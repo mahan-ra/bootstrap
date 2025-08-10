@@ -1,0 +1,114 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+@font-face {
+  font-family: bmw;
+  src: url(../font/Roboto-Italic-VariableFont_wdth\wght.ttf);
+}
+div.wraper {
+  width: 100%;
+}
+.navbar {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+}
+.navbar-brand img {
+  width: 45px;
+  margin-right: 10px;
+}
+
+.navbar-nav .nav-link {
+  font-size: 18px;
+  margin-right: 20px;
+  color: #000;
+}
+
+.offcanvas-body .nav-link {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.offcanvas-title {
+  font-weight: bold;
+}
+
+@media (min-width: 1200px) {
+  .offcanvas {
+    display: none !important;
+  }
+  .navbar-toggler {
+    display: none !important;
+  }
+}
+@media (max-width: 575.98px) {
+  .brand-text {
+    display: none !important;
+  }
+}
+
+a.slider-btn {
+  padding: 8px 4px;
+  border-radius: 0;
+}
+div.teaser {
+  margin-top: 150px;
+}
+
+@media screen and (min-width: 1200px) {
+  div.teaser {
+    padding: 0 60px !important;
+  }
+}
+@media screen and (min-width: 1300px) {
+  div.teaser {
+    padding: 0 100px !important;
+  }
+}
+h3.podcast-title{
+  font-size: 30px;
+}
+a.pod-listen-link{
+  border-radius: 0;
+}
+
+div.slider-navigation-btn>a{
+border-radius: 50%;
+}
+.slider-buttons button {
+  border-radius: 50%;
+ }
+ div.mecard{
+  margin-bottom: 300px;
+  background-color: none;
+ }
+
+ h3.models-title{
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+@media screen and (min-width: 550px) {
+  h3.models-title{
+    font-size: 50px !important;
+    letter-spacing: 5px !important;
+  }
+}
+.text-dark-gray{
+  color:#bbb;
+}
+
+.p-right{
+  padding-right: 80px;
+}
+@media screen and (min-width: 1100px) {
+  .p-right{
+    padding-right: 110px;
+  }
+}
+@media screen and (min-width: 1400px) {
+  .p-right{
+    padding-right: 150px;
+  }
+}
